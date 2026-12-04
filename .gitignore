@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 运行时缓存与日志（不入库）
+stations_cache.json
+*.log
+
+# Open Design 内部目录
+.od-frames/
+.od-skills/
+
+# 系统文件
+.DS_Store
+Thumbs.db

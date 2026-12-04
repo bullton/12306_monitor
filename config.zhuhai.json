@@ -1,0 +1,26 @@
+{
+  "train_date": "2026-12-12",
+  "routes": [
+    { "from": "珠海", "to": "珠海机场" }
+  ],
+  "time_window": {
+    "start": "06:00",
+    "end": "08:30"
+  },
+  "seat_types": ["无座", "二等座", "一等座"],
+  "poll_interval": {
+    "min": 25,
+    "max": 40
+  },
+  "request_interval": {
+    "min": 1.5,
+    "max": 3.0
+  },
+  "notify": {
+    "bark": { "enabled": false },
+    "wecom": { "enabled": false }
+  },
+  "max_failures": 3,
+  "timeout": 15,
+  "log_file": ""
+}

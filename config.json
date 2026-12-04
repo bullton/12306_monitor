@@ -1,0 +1,38 @@
+{
+  "train_date": "2026-12-12",
+  "routes": [
+    { "from": "珠海", "to": "珠海机场" },
+    { "from": "横琴", "to": "珠海机场" },
+    { "from": "珠海长隆", "to": "珠海机场" }
+  ],
+  "time_window": {
+    "start": "06:00",
+    "end": "09:30"
+  },
+  "seat_types": ["二等座", "一等座", "无座"],
+  "poll_interval": {
+    "min": 25,
+    "max": 40
+  },
+  "request_interval": {
+    "min": 1.5,
+    "max": 3.0
+  },
+  "notify": {
+    "bark": {
+      "enabled": false,
+      "server": "https://api.day.app",
+      "key": "",
+      "level": "timeSensitive",
+      "sound": "alarm",
+      "group": "12306"
+    },
+    "wecom": {
+      "enabled": false,
+      "webhook": ""
+    }
+  },
+  "max_failures": 3,
+  "timeout": 15,
+  "log_file": "monitor.log"
+}
